@@ -8,9 +8,9 @@
 | Brand | E-INFRA |
 | Website | https://e-infra.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-15 |
+| LastScraped | 2026-12-16 |
 
-## Jobs (7)
+## Jobs (6)
 
 ### Network & Security Engineer – OT / Industrial Networks
 
@@ -36,12 +36,6 @@
 - **Location**: Bucuresti
 - **Status**: scraped
 
-### Talent Acquisition Specialist - on site
-
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/f9tE8zF21L](https://electrogrup.applytojob.com/apply/jobs/details/f9tE8zF21L)
-- **Location**: Bucuresti
-- **Status**: scraped
-
 ### Network and Infrastructure Security Engineer L3
 
 - **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/yG8ga1OZ1h](https://electrogrup.applytojob.com/apply/jobs/details/yG8ga1OZ1h)
@@ -55,4 +49,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-15T01:19:12Z_
+_Generated at 2026-12-16T02:10:06Z_
