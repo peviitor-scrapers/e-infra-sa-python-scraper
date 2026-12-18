@@ -8,9 +8,15 @@
 | Brand | E-INFRA |
 | Website | https://e-infra.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-17 |
+| LastScraped | 2026-12-18 |
 
-## Jobs (6)
+## Jobs (7)
+
+### Economist
+
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/urSCopIK29](https://electrogrup.applytojob.com/apply/jobs/details/urSCopIK29)
+- **Location**: Cluj-Napoca
+- **Status**: scraped
 
 ### Network & Security Engineer – OT / Industrial Networks
 
@@ -49,4 +55,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-17T12:47:33Z_
+_Generated at 2026-12-18T12:26:23Z_
