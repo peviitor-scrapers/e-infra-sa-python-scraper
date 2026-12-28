@@ -8,7 +8,7 @@
 | Brand | E-INFRA |
 | Website | https://e-infra.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2026-12-27 |
+| LastScraped | 2026-12-28 |
 
 ## Jobs (7)
 
@@ -20,13 +20,13 @@
 
 ### Network & Security Engineer – OT / Industrial Networks
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/LWJJiTCyF7](https://electrogrup.applytojob.com/apply/jobs/details/LWJJiTCyF7)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/IgnWNddjTt](https://electrogrup.applytojob.com/apply/jobs/details/IgnWNddjTt)
 - **Location**: Bucuresti
 - **Status**: scraped
 
 ### Network & Security Engineer – OT / Industrial Networks
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/iA6z785oQd](https://electrogrup.applytojob.com/apply/jobs/details/iA6z785oQd)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/uJJDItWyHc](https://electrogrup.applytojob.com/apply/jobs/details/uJJDItWyHc)
 - **Location**: Cluj-Napoca
 - **Status**: scraped
 
@@ -44,15 +44,15 @@
 
 ### Network and Infrastructure Security Engineer L3
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/yG8ga1OZ1h](https://electrogrup.applytojob.com/apply/jobs/details/yG8ga1OZ1h)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/40fFmiEbqh](https://electrogrup.applytojob.com/apply/jobs/details/40fFmiEbqh)
 - **Location**: Bucuresti
 - **Status**: scraped
 
 ### Specialist Administrare Retele Industriale (OT)
 
-- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2](https://electrogrup.applytojob.com/apply/jobs/details/V3gVH4MgG2)
+- **URL**: [https://electrogrup.applytojob.com/apply/jobs/details/8wwZPjljcx](https://electrogrup.applytojob.com/apply/jobs/details/8wwZPjljcx)
 - **Location**: Cluj-Napoca
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-27T12:58:53Z_
+_Generated at 2026-12-28T16:12:00Z_
