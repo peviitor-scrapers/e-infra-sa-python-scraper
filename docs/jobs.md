@@ -8,7 +8,7 @@
 | Brand | E-INFRA |
 | Website | https://e-infra.ro |
 | Career | https://e-infra.ro/careers/ |
-| LastScraped | 2027-01-01 |
+| LastScraped | 2027-01-02 |
 
 ## Jobs (7)
 
@@ -55,4 +55,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2027-01-01T14:48:59Z_
+_Generated at 2027-01-02T13:26:45Z_
